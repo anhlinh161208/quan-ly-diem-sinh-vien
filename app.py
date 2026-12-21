@@ -92,4 +92,4 @@ st.pyplot(fig)
 plt.close(fig)
 
 # 8. Thong tin nguoi tao
-st.caption("Nguoi tao: HO TEN CUA BAN - MSSV: MSSV CUA BAN")
+st.caption("Người tạo: TRẦN BÙI ANH LĨNH - MSSV: 051208007536")
